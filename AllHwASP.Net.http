@@ -1,0 +1,6 @@
+@AllHwASP.Net_HostAddress = http://localhost:5163
+
+GET {{AllHwASP.Net_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
